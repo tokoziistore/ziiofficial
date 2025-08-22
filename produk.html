@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - Ziiofficial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family:'Balsamiq Sans', cursive;
+      margin:0;
+      background: linear-gradient(135deg,#fff3e0,#ffe0b2);
+      color:#333;
+    }
+    header {
+      background:#ff9800;
+      padding:25px 10px;
+      text-align:center;
+      color:white;
+      box-shadow:0 4px 6px rgba(0,0,0,0.2);
+    }
+    nav {
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      margin-top:15px;
+      gap:15px;
+    }
+    nav a {
+      background:white;
+      color:#ff5722;
+      text-decoration:none;
+      padding:10px 18px;
+      border-radius:10px;
+      font-weight:bold;
+      transition:0.3s;
+      border:2px solid #ff5722;
+    }
+    nav a:hover {
+      background:#ff5722;
+      color:white;
+      transform:scale(1.1);
+    }
+    section {
+      padding:35px;
+      text-align:center;
+    }
+    h1 {
+      color:#d84315;
+      text-shadow:2px 2px #ffe0b2;
+    }
+    .produk-container {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+      margin-top:20px;
+    }
+    .produk-card {
+      background:white;
+      border-radius:15px;
+      padding:20px;
+      width:280px;
+      box-shadow:0 3px 6px rgba(0,0,0,0.15);
+      text-align:left;
+      transition:0.3s;
+    }
+    .produk-card:hover {
+      transform:translateY(-5px);
+      box-shadow:0 6px 10px rgba(0,0,0,0.25);
+    }
+    .produk-card h3 {
+      margin:0 0 10px;
+      color:#ff5722;
+    }
+    .harga {
+      font-weight:bold;
+      color:#d84315;
+    }
+    .contact-links {
+      margin-top:40px;
+      text-align:center;
+    }
+    .contact-links a {
+      display:inline-block;
+      margin:10px;
+      padding:12px 20px;
+      background:#ff5722;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .contact-links a:hover {
+      background:#d84315;
+      transform:scale(1.05);
+    }
+    .note {
+      margin-top:15px;
+      font-size:14px;
+      color:#444;
+      font-style:italic;
+    }
+    footer {
+      background:#ff9800;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🛒 Produk Kami</h1>
+    <nav>
+      <a href="index.html">🏠 Beranda</a>
+      <a href="tentang.html">👤 Tentang</a>
+      <a href="produk.html">🛒 Produk</a>
+      <a href="testi.html">⭐ Testimoni</a>
+      <a href="linktree.html">🔗 Linktree</a>
+    </nav>
+  </header>
+
+  <section>
+    <div class="produk-container">
+      <div class="produk-card">
+        <h3>Jasa Instalasi Panel</h3>
+        <p>Instalasi panel Pterodactyl cepat & aman untuk kebutuhan hosting Anda.</p>
+        <p class="harga">Rp10.000</p>
+      </div>
+      <div class="produk-card">
+        <h3>Jasa Instalasi Theme</h3>
+        <p>Pasang theme elegan & responsif sesuai selera website Anda.</p>
+        <p class="harga">Rp10.000</p>
+      </div>
+      <div class="produk-card">
+        <h3>Jasa Fix Node Merah</h3>
+        <p>Perbaikan node error/merah agar server kembali normal tanpa gangguan.</p>
+        <p class="harga">Rp10.000</p>
+      </div>
+      <div class="produk-card">
+        <h3>VPS DigitalOcean</h3>
+        <p>VPS murah & berkualitas di DigitalOcean untuk berbagai kebutuhan server.</p>
+        <p class="harga">Mulai Rp15.000-Rp40.000</p>
+      </div>
+      <div class="produk-card">
+        <h3>All SC (Source Code)</h3>
+        <p>Koleksi source code premium untuk bot, panel, dan project digital lainnya.</p>
+        <p class="harga">Mulai Rp5.000</p>
+      </div>
+      <div class="produk-card">
+        <h3>Subdomain Murah</h3>
+        <p>Dapatkan subdomain unik dengan harga sangat terjangkau.</p>
+        <p class="harga">Rp5.000</p>
+      </div>
+      <div class="produk-card">
+        <h3>Reseller Panel</h3>
+        <p>Paket reseller panel lengkap untuk Anda yang ingin mulai bisnis hosting.</p>
+        <p class="harga">Rp15.000 (manen)</p>
+      </div>
+      <div class="produk-card">
+        <h3>ADP & PT Panel</h3>
+        <p>Layanan panel otomatis dengan sistem terintegrasi dan API.</p>
+        <p class="harga">Rp20.000 & Rp40.000</p>
+      </div>
+    </div>
+
+    <!-- Kontak pembelian -->
+    <div class="contact-links">
+      <a href="https://wa.me/6285723904263">💬 Hubungi via WhatsApp</a>
+      <a href="https://t.me/ziistr">📨 Hubungi via Telegram</a>
+      <p class="note">Jika admin tidak on / tidak respon di WhatsApp, silakan klik Telegram admin.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Ziiofficial - Semua Hak Dilindungi
+  </footer>
+</body>
+</html>
